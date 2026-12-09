@@ -1,0 +1,23 @@
+*{
+    font-family: 'Poppins', sans-serif;
+    color: #ff1414;
+}
+body{
+        background-color:blanchedalmond;
+}
+h1 + p{
+    text-transform:capitalize;
+    text-shadow: 2px 2px 0 rgb(245, 170, 58);
+}
+ul > li{
+    list-style:none;
+}
+ul li:nth-child(3){
+    color: rgb(245, 170, 58);
+}
+a:hover{
+    background-color:#a9c0ff;
+    font-size: 24px;
+    padding:30px
+    border-radius:50%
+}
